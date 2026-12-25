@@ -1,6 +1,6 @@
 # Muthmir - Smart Greenhouse Management System
 
-Muthmir is a comprehensive smart greenhouse management system that integrates IoT, AI, and mobile technology to revolutionize farming practices. This project aims to optimize agricultural operations through real-time monitoring, automated control systems, and data-driven insights.
+Muthmir is a smart greenhouse system that joins sensors, AI and a mobile app. It was a team graduation project and won 3rd place at IEEE Victoris 3.0 (2024) and at the 15th Port Said Engineering Day (2025). This repo holds the project website.
 
 ## Features
 
